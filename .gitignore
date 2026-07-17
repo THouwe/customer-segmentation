@@ -1,0 +1,16 @@
+# project spec kept local (reproduced in README appendix)
+CLAUDE.md
+
+# generated data — fully reproducible via src/synthetic_data.py (seed 42);
+# usage_events.csv alone is ~35 MB
+data/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+
+# local tooling
+.claude/
